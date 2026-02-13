@@ -1,5 +1,5 @@
 // script.js
-fetch("https://cdn-assets-loader.netlify.app/status.json", { cache: "no-store" })
+fetch("https://cdn-assets-loader-sensa.netlify.app//status.json", { cache: "no-store" })
   .then(res => res.json())
   .then(data => {
     if (data.status === "blocked") {
